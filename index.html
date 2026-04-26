@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nokto Group, LLC — Premium web design, business photography, custom wooden signage, and bespoke business services.">
+  <title>Nokto Group, LLC</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%23E21717'/><text y='.85em' font-size='72' fill='white' font-weight='900' font-family='Arial' x='12'>N</text></svg>">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header class="site-nav" role="banner">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo" aria-label="Nokto Group — Home">
+        <img src="images/nokto-badge.png" alt="NOKTO." class="nav-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+        <span class="nav-logo-fallback">NOKTO<span class="dot">.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#contact" class="nav-cta">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <section class="hero" id="home" aria-label="Nokto Group">
+      <div class="hero-inner">
+        <div class="hero-logo-wrap">
+          <img
+            src="images/nokto-group-logo.png"
+            alt="Nokto Group"
+            class="hero-logo-img"
+            onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+          >
+          <div class="hero-logo-css" aria-hidden="true">
+            <span class="css-nokto">NOKTO</span>
+            <span class="css-group">Group</span>
+          </div>
+        </div>
+        <div class="hero-accent-bar" aria-hidden="true"></div>
+        <p class="hero-tagline">We Build.&ensp;We Shoot.&ensp;We Craft.&ensp;We Host.</p>
+        <a href="#contact" class="btn-primary">Get Started</a>
+      </div>
+      <div class="hero-scroll-hint" aria-hidden="true">
+        <span>Our Services</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SERVICES CAROUSEL
+    ═══════════════════════════════════════════ -->
+    <section class="services-carousel" id="services" aria-label="Our Services" tabindex="0">
+      <div class="carousel-track" role="list">
+
+        <article class="carousel-slide active" role="listitem" aria-label="Web Design" style="background-image:url('images/web-design.jpeg')">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-number" aria-hidden="true">01</span>
+            <h2 class="slide-title">Web Design</h2>
+            <p class="slide-desc">Professionally crafted websites that convert visitors into customers. Built for performance, built to impress.</p>
+          </div>
+        </article>
+
+        <article class="carousel-slide" role="listitem" aria-label="Professional Photography" style="background-image:url('images/photography.jpeg')">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-number" aria-hidden="true">02</span>
+            <h2 class="slide-title">Professional Photography</h2>
+            <p class="slide-desc">Interior and exterior shoots that elevate your Google Business profile and show customers your best side.</p>
+          </div>
+        </article>
+
+        <article class="carousel-slide" role="listitem" aria-label="Custom Art and Signage" style="background-image:url('images/signage.jpeg')">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-number" aria-hidden="true">03</span>
+            <h2 class="slide-title">Custom Art &amp; Signage</h2>
+            <p class="slide-desc">Handcrafted wooden signs and wall art made to order. Distinctive pieces that define your space.</p>
+          </div>
+        </article>
+
+        <article class="carousel-slide" role="listitem" aria-label="Premium Services" style="background-image:url('images/premium-services.jpeg')">
+          <div class="slide-overlay" aria-hidden="true"></div>
+          <div class="slide-content">
+            <span class="slide-number" aria-hidden="true">04</span>
+            <h2 class="slide-title">Premium Services</h2>
+            <p class="slide-desc">Custom solutions built around your business — booking systems, productivity tools, and more. We set you up right.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Accessible fallback controls (visually subtle) -->
+      <div class="carousel-controls" aria-label="Carousel navigation">
+        <button class="carousel-btn" id="carouselPrev" aria-label="Previous service">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        </button>
+        <div class="carousel-dots" role="tablist" aria-label="Service slides">
+          <button class="dot-btn active" role="tab" aria-selected="true"  aria-label="Web Design"              data-index="0"></button>
+          <button class="dot-btn"        role="tab" aria-selected="false" aria-label="Professional Photography" data-index="1"></button>
+          <button class="dot-btn"        role="tab" aria-selected="false" aria-label="Custom Art and Signage"   data-index="2"></button>
+          <button class="dot-btn"        role="tab" aria-selected="false" aria-label="Premium Services"         data-index="3"></button>
+        </div>
+        <button class="carousel-btn" id="carouselNext" aria-label="Next service">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         HOW WE WORK
+    ═══════════════════════════════════════════ -->
+    <section class="how-we-work" id="process" aria-labelledby="hww-heading">
+      <div class="hww-inner">
+        <h2 class="section-heading" id="hww-heading">How We Work</h2>
+        <div class="hww-steps" role="list">
+
+          <div class="hww-step" role="listitem">
+            <span class="hww-num" aria-hidden="true">01</span>
+            <h3 class="hww-title">Reach Out</h3>
+            <p class="hww-desc">Tell us about your business and what you need. We listen first, always.</p>
+          </div>
+
+          <div class="hww-connector" aria-hidden="true"></div>
+
+          <div class="hww-step" role="listitem">
+            <span class="hww-num" aria-hidden="true">02</span>
+            <h3 class="hww-title">We Plan</h3>
+            <p class="hww-desc">We build a custom strategy tailored to your goals, timeline, and budget.</p>
+          </div>
+
+          <div class="hww-connector" aria-hidden="true"></div>
+
+          <div class="hww-step" role="listitem">
+            <span class="hww-num" aria-hidden="true">03</span>
+            <h3 class="hww-title">We Deliver</h3>
+            <p class="hww-desc">Premium results, on time. We don't hand it off until it's exactly right.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         CONTACT FORM
+    ═══════════════════════════════════════════ -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="contact-inner">
+        <div class="contact-header">
+          <h2 class="section-heading" id="contact-heading">Let's Work Together</h2>
+          <p class="contact-sub">Tell us what you're looking for and we'll be in touch.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post" novalidate aria-label="Contact form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name <span class="req" aria-label="required">*</span></label>
+              <input type="text"  id="name"    name="name"    placeholder="John Smith"              required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number <span class="req" aria-label="required">*</span></label>
+              <input type="tel"   id="phone"   name="phone"   placeholder="(555) 000-0000"          required autocomplete="tel">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email Address <span class="req" aria-label="required">*</span></label>
+              <input type="email" id="email"   name="email"   placeholder="you@yourbusiness.com"    required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="website">Current Website</label>
+              <input type="url"   id="website" name="website" placeholder="https://yourbusiness.com"        autocomplete="url">
+            </div>
+          </div>
+          <div class="form-group form-full">
+            <label for="services-desc">Services You're Looking For <span class="req" aria-label="required">*</span></label>
+            <textarea id="services-desc" name="services" rows="5"
+              placeholder="Tell us what you need — web design, photography, signage, custom services, or a combination..." required></textarea>
+          </div>
+          <div class="form-footer">
+            <span class="req-note"><span class="req" aria-hidden="true">*</span> Required fields</span>
+            <button type="submit" class="btn-primary form-submit">Send Message</button>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <img src="images/nokto-badge.png" alt="NOKTO." class="footer-badge"
+        onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <span class="footer-badge-text">NOKTO.</span>
+      <span class="footer-copy">&copy; 2025 Nokto Group, LLC. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
