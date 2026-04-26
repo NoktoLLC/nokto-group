@@ -643,9 +643,7 @@ button { font-family: inherit; cursor: pointer; }
 .footer-badge {
   height: 30px;
   width: auto;
-  /* Invert to white since the badge is dark on light background */
-  filter: brightness(0) invert(1);
-  opacity: 0.85;
+  opacity: 0.92;
 }
 
 .footer-badge-text {
